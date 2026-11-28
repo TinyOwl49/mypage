@@ -42,6 +42,7 @@
         display: flex;
         justify-content: center;
         margin-top: 4rem;
+        margin-bottom: 1rem;
         color: var(--secondary-color);
         font-size: 0.8rem;
         gap: 1rem;
