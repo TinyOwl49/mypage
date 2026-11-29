@@ -156,39 +156,6 @@
             </div>
         </div>
     </div>
-
-    <div class="picture">
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/11/image9-b7eae6d4.webp"
-            height="250px"
-            alt="森"
-        />
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/10/1-d2dd2fe3.webp"
-            height="250px"
-            alt="ブロッコリー"
-        />
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/10/名称未設定-f69d1ab9.webp"
-            height="250px"
-            alt="最近の思い出"
-        />
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/10/screen1-2d70ca6e.webp"
-            height="250px"
-            alt="風景"
-        />
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/10/p5js_create-ea6f0f0b.webp"
-            height="250px"
-            alt="風景2"
-        />
-        <ZoomableImage
-            src="https://img.nyanowl.me/diary/2026/11/soradane3-eed22b9e.webp"
-            height="250px"
-            alt="空だね"
-        />
-    </div>
 </main>
 
 <style lang="scss">
@@ -245,8 +212,7 @@
         font-size: 0.7rem;
     }
 
-    .drawing,
-    .picture {
+    .drawing {
         display: flex;
         justify-items: flex-start;
         overflow: auto;
