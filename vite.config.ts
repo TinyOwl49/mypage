@@ -21,8 +21,8 @@ export default defineConfig({
                 // Force runes mode for the project, except for libraries. Can be removed in svelte 6.
                 runes: ({ filename }) => filename.split(/[/\\]/).includes('node_modules') ? undefined : true,
                 // mdsvex が生成する `<script context="module">` 由来の警告を抑制
-                // warningFilter: (warning) =>
-                // !(warning.code === 'script_context_deprecated' && /\.(md|svx)$/.test(warning.filename ?? ''))
+                warningFilter: (warning) =>
+                    !(warning.code === 'script_context_deprecated' && /\.(md|svx)$/.test(warning.filename ?? ''))
             },
             adapter: adapter({
                 runtime: 'nodejs22.x'
@@ -31,6 +31,7 @@ export default defineConfig({
                 vitePreprocess(),
                 mdsvex({
                     extensions: ['.svx', '.md'],
+                    smartypants: { quotes: false }, //引用符などを自動で変換しない
                     remarkPlugins: [remarkMath],
                     rehypePlugins: [rehypeKatexSvelte],
                     highlight: {

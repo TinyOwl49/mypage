@@ -69,8 +69,9 @@
             <div class="favorite">
                 <a
                     href="https://music.youtube.com/playlist?list=PLMxJNfstQlp6tqqNx1p1GzT9-iPB3EaHJ"
-                    >好きな曲</a
                 >
+                    好きな曲
+                </a>
                 <a
                     href="https://www.youtube.com/watch?v=0b75cl4-qRE&list=PLMxJNfstQlp5dxeH_ORbG2CCRVGQcbe0S"
                 >
@@ -123,8 +124,9 @@
                 <a
                     href={resolve("/diary")}
                     style="position: relative; left: 10px; top: 2px;"
-                    >日記 一覧</a
                 >
+                    日記 一覧
+                </a>
             </span>
             <div class="now-playing">
                 <PopUpText
