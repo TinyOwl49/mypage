@@ -145,17 +145,17 @@
                 />
             </div>
 
-            <div>
-                <div class="corner-b">
-                    <a href="https://dic.pixiv.net/a/B%E6%A1%88">
-                        <img
-                            src="https://img.nyanowl.me/diary/2026/11/B-71071a43.webp"
-                            alt="B案"
-                        />
-                    </a>
-                </div>
-                <p class="congratiration-b">おめでとう！</p>
-            </div>
+            <!-- <div> -->
+            <!--     <div class="corner-b"> -->
+            <!--         <a href="https://dic.pixiv.net/a/B%E6%A1%88"> -->
+            <!--             <img -->
+            <!--                 src="https://img.nyanowl.me/diary/2026/11/B-71071a43.webp" -->
+            <!--                 alt="B案" -->
+            <!--             /> -->
+            <!--         </a> -->
+            <!--     </div> -->
+            <!--     <p class="congratiration-b">おめでとう！</p> -->
+            <!-- </div> -->
         </div>
     </div>
 </main>
