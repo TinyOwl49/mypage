@@ -226,7 +226,7 @@
         height: 300px;
     }
 
-    .corner-b {
+  .corner-b {
         border: 10px ridge darkorchid;
         width: 150px;
         margin: 0 auto;

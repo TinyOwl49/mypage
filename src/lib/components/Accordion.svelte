@@ -4,9 +4,7 @@
     import { slide } from "svelte/transition";
 
     type Props = Omit<HTMLAttributes<HTMLDivElement>, "title"> & {
-        /** クリックする見出し部分 (文字列 or Snippet) */
         title: string | Snippet;
-        /** 最初から開いておくか */
         open?: boolean;
         children: Snippet;
     };
@@ -36,7 +34,11 @@
         {/if}
     </button>
     {#if open}
-        <div id={contentId} class="accordion-content" transition:slide={{ duration: 200 }}>
+        <div
+            id={contentId}
+            class="accordion-content"
+            transition:slide={{ duration: 200 }}
+        >
             {@render children()}
         </div>
     {/if}
