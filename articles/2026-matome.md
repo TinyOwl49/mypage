@@ -48,7 +48,7 @@ thumbnail: https://img.nyanowl.me/articles/2026-matome/kurige-31438e2e.webp
 </div>
 
 個人的ベストアルバム
-<iframe class="full-in-smartphone" data-testid="embed-iframe" style="width: 560px; border-radius:12px;" src="https://open.spotify.com/embed/album/4Q6bIdnF6mpMcjSl0PHwL0?utm_source=generator&si=9fd413ae29f74753" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe class="full-in-smartphone" data-testid="embed-iframe" style="width: 560px; border-radius:12px;" src="https://open.spotify.com/embed/album/4Q6bIdnF6mpMcjSl0PHwL0?utm_source=generator&si=9fd413ae29f74753" height="400" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 <br><br>
 
