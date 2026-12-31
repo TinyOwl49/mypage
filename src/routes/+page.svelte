@@ -133,7 +133,7 @@
                     text="Now　聴いてる♫"
                     style="margin: 10px 0; color: skyblue; font-weight: bold;"
                 />
-                {@html `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7lrxDKr8QXLOzh5IKQ04eS?utm_source=generator&si=b94f212a8b504193" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`}
+                {@html `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3fd2lCArX1ahq3zPJsxwko?utm_source=generator&si=08902328b26d4fc6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`}
             </div>
         </div>
         <div class="gallery">
