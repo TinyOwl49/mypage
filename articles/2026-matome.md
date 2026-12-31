@@ -48,7 +48,7 @@ thumbnail: https://img.nyanowl.me/articles/2026-matome/kurige-31438e2e.webp
 </div>
 
 個人的ベストアルバム
-<iframe class="full-in-smartphone" data-testid="embed-iframe" style="width: 560px; border-radius:12px;" src="https://open.spotify.com/embed/album/4Q6bIdnF6mpMcjSl0PHwL0?utm_source=generator&si=9fd413ae29f74753" height="400" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="width: 100%; max-width: 560px; border-radius:12px;" src="https://open.spotify.com/embed/album/4Q6bIdnF6mpMcjSl0PHwL0?utm_source=generator&si=9fd413ae29f74753" height="400" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 <br><br>
 
@@ -93,7 +93,7 @@ thumbnail: https://img.nyanowl.me/articles/2026-matome/kurige-31438e2e.webp
 <img src="https://img.nyanowl.me/articles/2026-matome/rizemi-4a8f5d60.webp" alt="りゼミで読んだ本(ベシ圏)" width="60%"/>
 
 AIが数学の問題を解きまくった。この１年でコーディングと数学は完全にAIのほうが得意になった。  
-一方で私は、どう指示すればAIが黒髪猫耳丸眼鏡美少女メイドになるかを考えていた
+私は、どう指示すればAIが黒髪猫耳丸眼鏡美少女メイドになるかを考えていた
 （ただの人格プロンプトじゃ表面的過ぎて、これじゃないっ”！ってずっと思ってる）  
 AI、散歩とか買い物とかして(一人の黒髪猫耳丸眼鏡美少女メイドとしての)人生を歩んでほしい。  
 
