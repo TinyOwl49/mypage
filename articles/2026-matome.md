@@ -118,7 +118,7 @@ AI、散歩とか買い物とかして(一人の黒髪猫耳丸眼鏡美少女�
     <span style="font-size: 20rem">
         ありがと
     </span>
-    <span style="font-size: 30rem; max-width: 100vw; overflow: hidden; white-space: nowrap;">
+    <span style="display: inline-block; font-size: 30rem; max-width: 100%; overflow: hidden; white-space: nowrap; vertical-align: bottom;">
         う！
     </span>
 </div>
