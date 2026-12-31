@@ -1,7 +1,7 @@
 ---
 title: 忘年会
 description: 2026年ver です
-date: 2026-12-12
+date: 2026-12-31
 tags: [日記]
 thumbnail: https://img.nyanowl.me/articles/2026-matome/kurige-31438e2e.webp
 ---
@@ -106,11 +106,9 @@ AI、散歩とか買い物とかして(一人の黒髪猫耳丸眼鏡美少女�
 
 そういえば20歳になった。あんまり酔えないけど意外とお酒好きかもしれない（味）  
 
-好きなことが勉強から絵とか音楽とかプログラミングみたいなクラフトのほうへシフトしていった(気がする)。
-
 楽しかったイベント：りゼミ / サークルの合宿 / AMCJ / もし天
 
-コミケとフレチ予定が合わなくて行けなかった。来年こそ行きたい。
+コミケとフレチ、予定が合わなくて行けなかった。来年こそ行きたいです。
 
 <div style="margin-bottom: 200px">
     <span style="font-size: 10rem">
@@ -120,7 +118,7 @@ AI、散歩とか買い物とかして(一人の黒髪猫耳丸眼鏡美少女�
     <span style="font-size: 20rem">
         ありがと
     </span>
-    <span style="font-size: 30rem">
+    <span style="font-size: 30rem; max-width: 100%; overflow: hidden; white-space: nowrap;">
         う！
     </span>
 </div>
