@@ -85,6 +85,10 @@
     </div>
     <div class="drawing">
         <img
+            src="https://img.nyanowl.me/diary/01/newyear-5dff5541.webp"
+            alt="2027おめでとう"
+        />
+        <img
             src="https://img.nyanowl.me/diary/2026/11/shimauma_modoki-98e54cc5.webp"
             alt="サバンナシマシマオオナメクジ"
         />
@@ -226,7 +230,7 @@
         height: 300px;
     }
 
-  .corner-b {
+    .corner-b {
         border: 10px ridge darkorchid;
         width: 150px;
         margin: 0 auto;
